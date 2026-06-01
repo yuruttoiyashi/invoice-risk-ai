@@ -1,0 +1,15 @@
+name = "invoice-risk-ai"
+main = "src/worker.ts"
+compatibility_date = "2026-06-01"
+workers_dev = true
+preview_urls = true
+
+account_id = "fc2d0c3dfb47663c77d1ea0bb32f5904"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "invoice-risk-ai-db"
+database_id = "7a2b3cd2-0349-4aa5-a7e1-7da6af99dda1"
+
+[ai]
+binding = "AI"
